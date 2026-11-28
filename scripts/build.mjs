@@ -13,6 +13,12 @@ for (const target of ['dist', 'outputs/roas-rye-development']) {
   rmSync(target, { recursive: true, force: true })
   mkdirSync(target, { recursive: true })
   for (const file of ['site.js','enhancements.js','gifts.js','logo.js','logo.css','direct.js','direct.css','combined.css','extra.css','gifts.css','share-preview.png']) cpSync(file, `${target}/${file}`)
+  mkdirSync(`${target}/order`, { recursive: true })
+  cpSync('order/index.html', `${target}/order/index.html`)
+  const orderScript = readFileSync('order/order.js', 'utf8')
+  const formKey = readFileSync('site.js', 'utf8').match(/const web3FormsAccessKey = '([^']*)'/)?.[1] || ''
+  writeFileSync(`${target}/order/order.js`, orderScript.replace('__WEB3FORMS_ACCESS_KEY__', formKey))
+  cpSync('order/order.css', `${target}/order/order.css`)
   mkdirSync(`${target}/demos`, { recursive: true })
   cpSync('demo-barn', `${target}/demos/local-barn`, { recursive: true })
   cpSync('src/styles.css', `${target}/styles.css`)

@@ -44,3 +44,7 @@ form.addEventListener('submit', async (event) => {
   location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`
 })
 
+document.querySelectorAll('[data-order-package]').forEach(button => button.addEventListener('click', () => {
+  try { sessionStorage.setItem('rr-order-package', button.dataset.orderPackage); location.href = '/order/' }
+  catch { location.href = '/contact/' }
+}))

@@ -29,6 +29,10 @@ The project inquiry form uses Web3Forms. Its notification recipient and spam set
 2. For Web3Forms, add the form's public access key to `web3FormsAccessKey` in `site.js`. The form sends `multipart/form-data`, shows a loading state, and displays success only after Web3Forms confirms acceptance. Web3Forms describes this key as a public form identifier, not a secret API key.
 3. Never put secret provider API keys in frontend code.
 
+## Package interview
+
+Basic, Pro, and Advanced pricing buttons open the five-step interview in `order/`. The selected package is stored in the current browser tab and included with the answers sent through the same Web3Forms inbox as the contact form. The build reads the public Web3Forms form identifier from `site.js` into the generated interview script. No payment is collected. The session check guides navigation; it is not authentication or a security boundary.
+
 ## AI styling and website descriptions
 
 `api/ai.js` is a Vercel function using OpenRouter free model routing. Set `OPENROUTER_API_KEY` as a **server-side** Vercel environment variable and redeploy. Do not put it in client code. The frontend sends a visitor's style prompt, or readable text from a visitor-supplied public website, to OpenRouter and its model providers. Depending on the selected model and account settings, prompts may be retained or used for training. Free models can be unavailable and typically have a shared 50 requests/day limit; review provider privacy settings. The suggested description is included in the inquiry only when the visitor opts in. Website screenshots are not implemented.
@@ -42,4 +46,3 @@ This is Vercel-compatible: import the repository, use `npm run build` and output
 ## Search and local marketing
 
 The build creates canonical URLs, page-specific titles and descriptions, `sitemap.xml`, `robots.txt`, and a share image. The service area is Lawrenceburg, Lexington, and surrounding communities. The current Vercel domain is verified in Google Search Console for the owner account, and the sitemap was submitted. Keep the Google verification meta tag in place; repeat verification and update the canonical domain if the site moves to a custom domain. Add real demo URLs and client-approved work when available; the current examples are concepts. A Google Business Profile requires eligibility and verification.
-

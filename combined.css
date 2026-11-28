@@ -13,3 +13,5 @@
 
 /* Four pricing choices stay readable on desktop and stack on phones. */
 @media(min-width:761px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price-card{min-height:560px}}
+
+.price-card .order-button{width:100%;margin-top:auto}
