@@ -2,7 +2,7 @@ import { cpSync, mkdirSync, rmSync, readFileSync, writeFileSync } from 'node:fs'
 const origin = 'https://roasryedev.vercel.app'
 const pages = {
   home: { path: '/', title: 'Custom Websites in Lawrenceburg & Lexington | Roas Rye Development', description: 'Websites that help local customers understand your services and get in touch. Serving Lawrenceburg, Lexington and nearby communities; starting at $179.99.' },
-  work: { path: '/work/', title: 'Website Portfolio Demos | Roas Rye Development', description: 'Explore interactive and conceptual website demos for local businesses, including a farm shop storefront.' },
+  work: { path: '/work/', title: 'Website Portfolio Demos | Roas Rye Development', description: 'Explore interactive website demos for a farm shop, mobile detailer and family roofing company.' },
   services: { path: '/services/', title: 'Website Services & Pricing | Roas Rye Development', description: 'Compare website packages and ongoing costs, starting at $179.99, for businesses in Lawrenceburg, Lexington and nearby communities.' },
   contact: { path: '/contact/', title: 'Contact & Request a Quote | Roas Rye Development', description: 'Tell Roas Rye Development about your website project or call and text directly.' },
 }
@@ -22,6 +22,7 @@ for (const target of ['dist', 'outputs/roas-rye-development']) {
   mkdirSync(`${target}/demos`, { recursive: true })
   cpSync('demo-barn', `${target}/demos/local-barn`, { recursive: true })
   cpSync('demo-detail', `${target}/demos/jjs-mobile-detailing`, { recursive: true })
+  cpSync('demo-roof', `${target}/demos/ray-family-roofing`, { recursive: true })
   cpSync('src/styles.css', `${target}/styles.css`)
   for (const [name, page] of Object.entries(pages)) {
     const metadata = `<meta name="description" content="${page.description}"><link rel="canonical" href="${origin}${page.path}"><meta property="og:title" content="${page.title}"><meta property="og:description" content="${page.description}"><meta property="og:type" content="website"><meta property="og:url" content="${origin}${page.path}"><meta property="og:image" content="${origin}/share-preview.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${origin}/share-preview.png">`

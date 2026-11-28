@@ -25,6 +25,10 @@ The fictional farm shop is in `demo-barn/` and is published at `/demos/local-bar
 
 The fictional mobile detailing site is in `demo-detail/` and published at `/demos/jjs-mobile-detailing/`. Services, vehicle size charges, add-ons, and travel pricing are defined in `detail.js`; the first 25 miles are included and each additional one-way mile is $5. Distance is entered manually. Booking is a browser-only simulation: it sends no data, reserves no appointment, and collects no payment. Replace the demo images and business details when supplied.
 
+## Ray Family Roofing demo
+
+The fictional roofing site is in `demo-roof/` and published at `/demos/ray-family-roofing/`. Service and price examples are in its HTML, and the interactive estimate request is in `roof.js`. The request is a browser-only simulation: no data is sent, no appointment is reserved, and no payment is collected. The property photo is illustrative.
+
 ## Lead capture
 
 The project inquiry form uses Web3Forms. Its notification recipient and spam settings are managed in the Web3Forms dashboard; the current form is configured for the owner's Google inbox. The form reports success only when the provider confirms acceptance.
