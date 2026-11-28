@@ -1,9 +1,9 @@
 import { cpSync, mkdirSync, rmSync, readFileSync, writeFileSync } from 'node:fs'
 const origin = 'https://roasryedev.vercel.app'
 const pages = {
-  home: { path: '/', title: 'Custom Websites in Lawrenceburg & Lexington | Roas Rye Development', description: 'Custom-coded websites for local businesses in Lawrenceburg, Lexington and nearby Kentucky communities. Packages start at $179.99.' },
-  work: { path: '/work/', title: 'Website Portfolio Demos | Roas Rye Development', description: 'Explore website concepts for local restaurants, home service businesses and wellness studios.' },
-  services: { path: '/services/', title: 'Website Services & Pricing | Roas Rye Development', description: 'Compare custom website packages, starting at $179.99, for Lawrenceburg, Lexington and surrounding Kentucky communities.' },
+  home: { path: '/', title: 'Custom Websites in Lawrenceburg & Lexington | Roas Rye Development', description: 'Websites that help local customers understand your services and get in touch. Serving Lawrenceburg, Lexington and nearby communities; starting at $179.99.' },
+  work: { path: '/work/', title: 'Website Portfolio Demos | Roas Rye Development', description: 'Explore interactive and conceptual website demos for local businesses, including a farm shop storefront.' },
+  services: { path: '/services/', title: 'Website Services & Pricing | Roas Rye Development', description: 'Compare website packages and ongoing costs, starting at $179.99, for businesses in Lawrenceburg, Lexington and nearby communities.' },
   contact: { path: '/contact/', title: 'Contact & Request a Quote | Roas Rye Development', description: 'Tell Roas Rye Development about your website project or call and text directly.' },
 }
 let source = readFileSync('index.html', 'utf8')
@@ -29,4 +29,3 @@ for (const target of ['dist', 'outputs/roas-rye-development']) {
   if (target.startsWith('outputs/')) cpSync('README.md', `${target}/README.md`)
 }
 console.log('Built four searchable pages in dist/ and outputs/roas-rye-development/.')
-
