@@ -11,3 +11,5 @@
 .price-card li::before{content:"";width:5px;height:5px;margin-top:.5em;flex:none;background:var(--accent);border-radius:50%}
 .work-entry__meta .button{margin-top:24px}.barn-preview{display:block;background:#f8f4e9;border:1px solid #253d2c;box-shadow:9px 9px 0 #253d2c;text-decoration:none;color:#253d2c;overflow:hidden}.barn-preview__heading{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:#253d2c;color:#fff;font-weight:700;font-size:12px;letter-spacing:.04em}.barn-preview__heading small{font-size:9px}.barn-preview__intro{padding:30px;background:#ddd9c7}.barn-preview__intro span{display:block;font-size:9px;letter-spacing:.1em;color:#a45135;margin-bottom:14px}.barn-preview__intro strong{font:400 clamp(2rem,4vw,3.5rem)/1 Georgia,serif}.barn-preview__products{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:16px}.barn-preview__products img{width:100%;aspect-ratio:1;object-fit:contain;background:#f2eee2}
 
+/* Four pricing choices stay readable on desktop and stack on phones. */
+@media(min-width:761px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price-card{min-height:560px}}
