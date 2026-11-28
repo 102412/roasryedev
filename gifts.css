@@ -5,3 +5,4 @@
 @media(max-width:760px){.gift-stack{bottom:66px;transform:translateX(-50%) scale(.75);transform-origin:center bottom}.gift-hint{font-size:9px;bottom:15px}.gift-card{left:5%;right:5%;bottom:12%;padding:24px}.gift-card h3{font-size:32px}.gift-card .gift-copy{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.gift-sky span,.gift-card{animation:none}.gift-lid,.gift{transition:none}.gift.opening .gift-lid{transform:translate(-18px,-92px) rotate(-25deg)}}
 
+.gift-card .gift-custom{font-size:12px;line-height:1.4;margin:12px 0 0}.gift-card .gift-custom a{font-size:12px;padding:0}

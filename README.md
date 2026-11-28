@@ -21,6 +21,10 @@ Run `npm run lint` and `npm run build` before release. The deployment files are 
 
 The fictional farm shop is in `demo-barn/` and is published at `/demos/local-barn/`. Edit the product list, example prices, source links and categories in `demo-barn/store.js`; product photos and the supplied recolored logo are in `demo-barn/assets/`. The address and phone are intentionally placeholders. Prices are snapshots from the linked retailer, not live inventory. The cart is stored only for the browser session, and checkout is a visual demonstration that does not collect payment details or place orders. The demo is marked noindex. Verify permission to use product imagery before using it beyond this portfolio demo.
 
+## JJ’s Mobile Detailing demo
+
+The fictional mobile detailing site is in `demo-detail/` and published at `/demos/jjs-mobile-detailing/`. Services, vehicle size charges, add-ons, and travel pricing are defined in `detail.js`; the first 25 miles are included and each additional one-way mile is $5. Distance is entered manually. Booking is a browser-only simulation: it sends no data, reserves no appointment, and collects no payment. Replace the demo images and business details when supplied.
+
 ## Lead capture
 
 The project inquiry form uses Web3Forms. Its notification recipient and spam settings are managed in the Web3Forms dashboard; the current form is configured for the owner's Google inbox. The form reports success only when the provider confirms acceptance.

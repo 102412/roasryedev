@@ -15,3 +15,5 @@
 @media(min-width:761px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price-card{min-height:560px}}
 
 .price-card .order-button{width:100%;margin-top:auto}
+
+.detail-preview{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1.18;padding:7%;color:white;text-decoration:none;background:linear-gradient(90deg,#0b191ee8,#0b191e55),url(/demos/jjs-mobile-detailing/assets/detail-hero.jpg) center/cover;box-shadow:9px 9px 0 var(--ink)}.detail-preview>span{font-size:25px;font-weight:700}.detail-preview small{font-size:9px;letter-spacing:.1em}.detail-preview strong{font:700 clamp(2rem,5vw,4.7rem)/.9 Arial,sans-serif;letter-spacing:-.05em}.detail-preview i{font:700 11px Arial,sans-serif;color:#d1fa58;font-style:normal}

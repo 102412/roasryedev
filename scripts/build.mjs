@@ -21,6 +21,7 @@ for (const target of ['dist', 'outputs/roas-rye-development']) {
   cpSync('order/order.css', `${target}/order/order.css`)
   mkdirSync(`${target}/demos`, { recursive: true })
   cpSync('demo-barn', `${target}/demos/local-barn`, { recursive: true })
+  cpSync('demo-detail', `${target}/demos/jjs-mobile-detailing`, { recursive: true })
   cpSync('src/styles.css', `${target}/styles.css`)
   for (const [name, page] of Object.entries(pages)) {
     const metadata = `<meta name="description" content="${page.description}"><link rel="canonical" href="${origin}${page.path}"><meta property="og:title" content="${page.title}"><meta property="og:description" content="${page.description}"><meta property="og:type" content="website"><meta property="og:url" content="${origin}${page.path}"><meta property="og:image" content="${origin}/share-preview.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${origin}/share-preview.png">`
