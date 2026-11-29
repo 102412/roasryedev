@@ -1,18 +1,18 @@
 import { cpSync, mkdirSync, rmSync, readFileSync, writeFileSync } from 'node:fs'
 const origin = 'https://roasryedev.vercel.app'
 const pages = {
-  home: { path: '/', title: 'Custom Websites in Lawrenceburg & Lexington | Roas Rye Development', description: 'Websites that help local customers understand your services and get in touch. Serving Lawrenceburg, Lexington and nearby communities; starting at $179.99.' },
+  home: { path: '/', title: 'Custom Websites in Lawrenceburg & Lexington | Roas Rye Development', description: 'Get one live, hosted webpage for $299 from Roas Rye Development. Serving Lawrenceburg, Lexington and nearby Kentucky communities.' },
   work: { path: '/work/', title: 'Website Portfolio Demos | Roas Rye Development', description: 'Explore interactive website demos for a farm shop, mobile detailer and family roofing company.' },
-  services: { path: '/services/', title: 'Website Services & Pricing | Roas Rye Development', description: 'Compare website packages and ongoing costs, starting at $179.99, for businesses in Lawrenceburg, Lexington and nearby communities.' },
+  services: { path: '/services/', title: 'Website Services & Pricing | Roas Rye Development', description: 'Explore the $299 Ready-to-Use Website and compare other website packages for businesses near Lawrenceburg and Lexington.' },
   contact: { path: '/contact/', title: 'Contact & Request a Quote | Roas Rye Development', description: 'Tell Roas Rye Development about your website project or call and text directly.' },
 }
 let source = readFileSync('index.html', 'utf8')
-source = source.replace(/(href|src)="(styles\.css|extra\.css|gifts\.css|logo\.css|direct\.css|combined\.css|site\.js|enhancements\.js|gifts\.js|logo\.js|direct\.js)"/g, '$1="/$2"')
+source = source.replace(/(href|src)="(styles\.css|extra\.css|gifts\.css|logo\.css|direct\.css|combined\.css|site\.js|enhancements\.js|gifts\.js|logo\.js|direct\.js|ready\.js)"/g, '$1="/$2"')
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Object.values(pages).map(page => `<url><loc>${origin}${page.path}</loc></url>`).join('')}</urlset>\n`
 for (const target of ['dist', 'outputs/roas-rye-development']) {
   rmSync(target, { recursive: true, force: true })
   mkdirSync(target, { recursive: true })
-  for (const file of ['site.js','enhancements.js','gifts.js','logo.js','logo.css','direct.js','direct.css','combined.css','extra.css','gifts.css','share-preview.png']) cpSync(file, `${target}/${file}`)
+  for (const file of ['site.js','enhancements.js','gifts.js','logo.js','logo.css','direct.js','direct.css','ready.js','combined.css','extra.css','gifts.css','share-preview.png']) cpSync(file, `${target}/${file}`)
   mkdirSync(`${target}/order`, { recursive: true })
   cpSync('order/index.html', `${target}/order/index.html`)
   const orderScript = readFileSync('order/order.js', 'utf8')

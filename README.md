@@ -29,6 +29,10 @@ The fictional mobile detailing site is in `demo-detail/` and published at `/demo
 
 The fictional roofing site is in `demo-roof/` and published at `/demos/ray-family-roofing/`. Service and price examples are in its HTML, and the interactive estimate request is in `roof.js`. The request is a browser-only simulation: no data is sent, no appointment is reserved, and no payment is collected. The property photo is illustrative.
 
+## Ready-to-Use Website
+
+The $299 offer and its terms are in `index.html`. The short inquiry form is selected by `/contact/?offer=ready` and uses `ready.js` with the existing Web3Forms configuration from `site.js`. Its phone-or-email input is required, and its success message appears only after Web3Forms accepts the submission. Hosting duration, custom domain terms, and third-party subscription costs for this offer have not been specified.
+
 ## Lead capture
 
 The project inquiry form uses Web3Forms. Its notification recipient and spam settings are managed in the Web3Forms dashboard; the current form is configured for the owner's Google inbox. The form reports success only when the provider confirms acceptance.
